@@ -4,7 +4,7 @@ Bland, J. M., & Altman, D. G. (1986). Statistical methods for assessing agreemen
 
 Bland, J. M., & Altman, D. G. (1999). Measuring agreement in method comparison studies. *Statistical Methods in Medical Research*, *8*(2), 135–160.
 
-Bradski, G. (2000). The OpenCV Library. *Dr. Dobb's Journal of Software Tools*.
+Bradski, G. (2000, November). The OpenCV Library. *Dr. Dobb's Journal of Software Tools*.
 
 Cheung, C. Y., Ran, A. R., Wang, S., et al. (2022). A deep learning model for detection of Alzheimer's disease based on retinal photographs: a retrospective, multicentre case-control study. *The Lancet Digital Health*, *4*(11), e806–e815. https://doi.org/10.1016/S2589-7500(22)00169-8
 
@@ -30,11 +30,11 @@ Giesser, S. D., Turgut, F., Saad, A., Zoellin, J. R., Sommer, C., Zhou, Y., Wagn
 
 Hanley, J. A., & McNeil, B. J. (1982). The meaning and use of the area under a receiver operating characteristic (ROC) curve. *Radiology*, *143*(1), 29–36. https://doi.org/10.1148/radiology.143.1.7063747
 
-Harris, C. R., et al. (2020). Array programming with NumPy. *Nature*, *585*, 357–362. https://doi.org/10.1038/s41586-020-2649-2
+Harris, C. R., et al. (2020). Array programming with NumPy. *Nature*, *585*(7825), 357–362. https://doi.org/10.1038/s41586-020-2649-2
 
-Huang, F., et al. (2016). Reliability of using retinal vascular fractal dimension as a biomarker in the diabetic retinopathy detection. *Journal of Ophthalmology*, *2016*, 6259047. https://doi.org/10.1155/2016/6259047
+Huang, F., Dashtbozorg, B., Zhang, J., Bekkers, E., Abbasi-Sureshjani, S., Berendschot, T. T. J. M., & ter Haar Romeny, B. M. (2016). Reliability of using retinal vascular fractal dimension as a biomarker in the diabetic retinopathy detection. *Journal of Ophthalmology*, *2016*, 6259047. https://doi.org/10.1155/2016/6259047
 
-Hubbard, L. D., Brothers, R. J., King, W. N., et al. (1999). Methods for evaluation of retinal microvascular abnormalities associated with hypertension/sclerosis in the Atherosclerosis Risk in Communities Study. *Ophthalmology*, *106*(12), 2269–2280.
+Hubbard, L. D., Brothers, R. J., King, W. N., Clegg, L. X., Klein, R., Cooper, L. S., Sharrett, A. R., Davis, M. D., & Cai, J. (1999). Methods for evaluation of retinal microvascular abnormalities associated with hypertension/sclerosis in the Atherosclerosis Risk in Communities Study. *Ophthalmology*, *106*(12), 2269–2280. https://doi.org/10.1016/S0161-6420(99)90525-0
 
 Hunter, J. D. (2007). Matplotlib: A 2D graphics environment. *Computing in Science & Engineering*, *9*(3), 90–95. https://doi.org/10.1109/MCSE.2007.55
 
@@ -52,25 +52,25 @@ London, A., Benhar, I., & Schwartz, M. (2013). The retina as a window to the bra
 
 Lyu, X., Jajal, P., Tahir, M. Z., & Zhang, S. (2022). Fractal dimension of retinal vasculature as an image quality metric for automated fundus image analysis systems. *Scientific Reports*, *12*, 11868. https://doi.org/10.1038/s41598-022-16089-3
 
-Mainster, M. A. (1990). The fractal properties of retinal vessels: embryological and clinical implications. *Eye*, *4*, 235–241.
+Mainster, M. A. (1990). The fractal properties of retinal vessels: embryological and clinical implications. *Eye*, *4*(1), 235–241. https://doi.org/10.1038/eye.1990.33
 
 McGrory, S., Cameron, J. R., Pellegrini, E., Warren, C., Doubal, F. N., Deary, I. J., Dhillon, B., Wardlaw, J. M., Trucco, E., & MacGillivray, T. J. (2017). The application of retinal fundus camera imaging in dementia: A systematic review. *Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring*, *6*, 91–107. https://doi.org/10.1016/j.dadm.2016.11.001
 
-McKinney, W. (2010). Data Structures for Statistical Computing in Python. In *Proceedings of the 9th Python in Science Conference* (pp. 56–61).
+McKinney, W. (2010). Data Structures for Statistical Computing in Python. In *Proceedings of the 9th Python in Science Conference* (pp. 56–61). https://doi.org/10.25080/Majora-92bf1922-00a
 
 Nakayama, L. F., Goncalves, M., Zago Ribeiro, L., Santos, H., Ferraz, D., Malerbi, F., Celi, L. A., & Regatieri, C. (2023). *A Brazilian Multilabel Ophthalmological Dataset (BRSET)* (Version 1.0.0). PhysioNet. https://doi.org/10.13026/xcxw-8198
 
 Nakayama, L. F., Zago Ribeiro, L., Restrepo, D., Santos Barboza, N., Dias Fiterman, R., Vieira Sousa, M. L., Pereira, A. D. A., Regatieri, C., Malerbi, F. K., & Andrade, R. (2024). *mBRSET, a Mobile Brazilian Retinal Dataset* (Version 1.0). PhysioNet. https://doi.org/10.13026/qxpd-1y65
 
-oDocs Eye Care. (n.d.). *visoScope 2.0 open design files*. https://www.odocs-tech.com
+oDocs Eye Care. (2026). *visoScope 2.0 smartphone retinal imaging adapter: 3D-printable design files* [Design files supplied by personal communication]. https://www.odocs-tech.com
 
-Paszke, A., et al. (2019). PyTorch: An Imperative Style, High-Performance Deep Learning Library. In *Advances in Neural Information Processing Systems 32*.
+Paszke, A., et al. (2019). PyTorch: An Imperative Style, High-Performance Deep Learning Library. In *Advances in Neural Information Processing Systems 32* (pp. 8024–8035). Curran Associates.
 
 Pauli, T. W., Gangaputra, S., Hubbard, L. D., Thayer, D. W., Chandler, C. S., Peng, Q., Narkar, A., Ferrier, N. J., & Danis, R. P. (2012). Effect of image compression and resolution on retinal vascular caliber. *Investigative Ophthalmology & Visual Science*, *53*(9), 5117–5123. https://doi.org/10.1167/iovs.12-9643
 
-Pech-Pacheco, J. L., Cristóbal, G., Chamorro-Martínez, J., & Fernández-Valdivia, J. (2000). Diatom autofocusing in brightfield microscopy: a comparative study. In *Proceedings of the 15th International Conference on Pattern Recognition* (Vol. 3, pp. 314–317).
+Pech-Pacheco, J. L., Cristóbal, G., Chamorro-Martínez, J., & Fernández-Valdivia, J. (2000). Diatom autofocusing in brightfield microscopy: a comparative study. In *Proceedings of the 15th International Conference on Pattern Recognition* (Vol. 3, pp. 314–317). https://doi.org/10.1109/ICPR.2000.903548
 
-Pedregosa, F., et al. (2011). Scikit-learn: Machine Learning in Python. *Journal of Machine Learning Research*, *12*, 2825–2830.
+Pedregosa, F., et al. (2011). Scikit-learn: Machine Learning in Python. *Journal of Machine Learning Research*, *12*(85), 2825–2830.
 
 Pollard, T., Moody, B. E., Lehman, L.-w. H., Gow, B. J., Fernandes, C., Xie, C., Johnson, A., Mark, R. G., & Heldt, T. (2026). PhysioNet as a global platform for biomedical research. *Nature Health*, *1*(8), 792–795. https://doi.org/10.1038/s44360-026-00096-z
 
