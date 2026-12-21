@@ -1,0 +1,17 @@
+data/
+mbrset*/
+*.zip
+*.aria2
+*.jpg
+*.jpeg
+*.JPG
+*.png
+*.csv
+*.pth
+*.pt
+outputs/
+
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.env
