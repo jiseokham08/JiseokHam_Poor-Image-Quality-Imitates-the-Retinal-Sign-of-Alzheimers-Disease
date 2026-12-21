@@ -26,12 +26,12 @@ def run():
     ps = _images()
     print("visoScope photographs found:", len(ps))
     if not ps:
-        raise RuntimeError("no photographs found in " + SRC)
+        raise RuntimeError("empty")
     if os.path.exists(os.path.join(OUT, "DONE")):
         print("already done - skipped (delete the DONE file in the results folder to run again)")
         return
     if not os.path.exists(os.path.join(S.AUTOMORPH_DIR, "run.sh")):
-        raise RuntimeError("AutoMorph is not installed in this session - run the install cells and the fix cell first.")
+        raise RuntimeError("uninstalled")
     shutil.rmtree(WORK, ignore_errors=True)
     os.makedirs(os.path.join(WORK, "images"))
     os.makedirs(OUT, exist_ok=True)

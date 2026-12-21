@@ -38,7 +38,7 @@ def _seed(*parts):
 def _read_rgb(path):
     img = cv2.imread(path, cv2.IMREAD_COLOR)
     if img is None:
-        raise IOError(f"cannot read {path}")
+        raise IOError("unreadable")
     return cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
 
 

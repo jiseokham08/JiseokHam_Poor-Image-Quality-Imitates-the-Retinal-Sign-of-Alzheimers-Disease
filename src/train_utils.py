@@ -24,7 +24,7 @@ class FundusDataset(Dataset):
 
         img_bgr = cv2.imread(path)
         if img_bgr is None:
-            raise FileNotFoundError(f"Could not read image: {path}")
+            raise FileNotFoundError("unreadable")
         img = cv2.cvtColor(img_bgr, cv2.COLOR_BGR2RGB)
 
         if self.severity is not None and self.severity > 0:

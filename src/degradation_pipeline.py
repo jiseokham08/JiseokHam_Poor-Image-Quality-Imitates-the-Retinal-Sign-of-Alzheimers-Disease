@@ -61,7 +61,7 @@ def degrade_image(image, severity_level, seed=None):
         np.random.seed(seed)
 
     if severity_level not in SEVERITY_PRESETS:
-        raise ValueError(f"severity_level must be 0-4, got {severity_level}")
+        raise ValueError("severity")
 
     p = SEVERITY_PRESETS[severity_level]
     result = image.copy()

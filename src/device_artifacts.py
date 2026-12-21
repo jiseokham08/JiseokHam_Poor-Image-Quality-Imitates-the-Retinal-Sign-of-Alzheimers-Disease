@@ -187,11 +187,11 @@ DEGRADATION_TYPES = list(SINGLE_PRESETS)
 
 def degrade_single(image, dtype, level, seed=None):
     if dtype not in SINGLE_PRESETS:
-        raise ValueError(f"unknown dtype {dtype!r}; choose from {DEGRADATION_TYPES}")
+        raise ValueError("dtype")
     if level == 0:
         return image.copy()
     if level not in (1, 2, 3, 4):
-        raise ValueError(f"level must be 0-4, got {level}")
+        raise ValueError("level")
     rng = np.random.default_rng(seed)
     p = SINGLE_PRESETS[dtype][level]
 

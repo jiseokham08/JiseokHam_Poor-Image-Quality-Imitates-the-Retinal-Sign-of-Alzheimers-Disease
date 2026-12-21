@@ -42,7 +42,7 @@ def check_setup():
     missing = [s for s in stems if s not in src]
     print(f"selected images: {len(stems)} | found in pool: {len(stems) - len(missing)}")
     if missing:
-        raise RuntimeError("Some selected images are not in the pool - re-download the EyePACS pool first.")
+        raise RuntimeError("missing")
     sizes, diams = [], []
     for s in stems:
         im = S._read_rgb(src[s]); sizes.append(im.shape[:2])
@@ -91,7 +91,7 @@ def run():
         name = f"{PREFIX}_{b:02d}"
         img_dir = os.path.join(S.WORK_ROOT, name, "images")
         if not os.path.exists(os.path.join(S.DRIVE_ROOT, name, "DONE")) and not os.path.isdir(img_dir):
-            raise RuntimeError(f"{name}: images missing in this session - run B.generate() first.")
+            raise RuntimeError("missing")
         S.run_folder_once(name, [], copy_images=False)
 
 

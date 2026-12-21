@@ -60,10 +60,7 @@ def verify_no_patient_leakage(train_df, val_df, test_df):
 
     for name, overlap in overlaps.items():
         if overlap:
-            raise AssertionError(
-                f"PATIENT LEAKAGE in {name}: {len(overlap)} shared patients. "
-                f"Example ids: {list(overlap)[:5]}"
-            )
+            raise AssertionError("leakage")
     return True
 
 

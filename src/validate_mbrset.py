@@ -122,7 +122,7 @@ def run(sub=None):
     shuffled = sub.sample(frac=1, random_state=SEED)
     order = list(zip(shuffled["path"], shuffled["stem"].astype(str)))
     if len({_safe(st) for _, st in order}) != len(order):
-        raise RuntimeError("safe-name collision in manifest - stop and report (no IDs)")
+        raise RuntimeError("collision")
     chunks = [order[i:i + BATCH] for i in range(0, len(order), BATCH)]
     for b, paths in enumerate(chunks):
         name = f"{PREFIX}_{b:02d}"
@@ -131,8 +131,7 @@ def run(sub=None):
             print(f"[{name}] already done - skipped")
             continue
         if not os.path.exists(os.path.join(sweep.AUTOMORPH_DIR, "run.sh")):
-            raise RuntimeError("AutoMorph not installed in this session - run the "
-                               "install cells + fix cell first.")
+            raise RuntimeError("uninstalled")
         shutil.rmtree(drive_dir, ignore_errors=True)
         data_dir = os.path.join(WORK, name)
         shutil.rmtree(data_dir, ignore_errors=True)
@@ -141,9 +140,8 @@ def run(sub=None):
             try:
                 ext = os.path.splitext(p)[1].lower() or ".jpg"
                 shutil.copy(p, os.path.join(data_dir, "images", _safe(st) + ext))
-            except Exception as e:
-                raise RuntimeError(f"[{name}] could not copy image #{i} "
-                                   f"({type(e).__name__}) - path withheld") from None
+            except Exception:
+                raise RuntimeError("copy") from None
         print(f"[{name}] running AutoMorph on {len(paths)} images ...", flush=True)
         runner = run_automorph_forced if FORCE_ALL else sweep.run_automorph
         rc = runner(data_dir, os.path.join(data_dir, "automorph.log"))
